@@ -1,0 +1,27 @@
+{
+  "recruiters": [
+    {
+      "id": 1,
+      "name": "לילך ברון",
+      "company": "תגבור",
+      "phone": "0526197073",
+      "email": "lilahb@tcmcareer.com",
+      "address": "",
+      "website": "",
+      "status": "new",
+      "notes": "מחליפה של דיאנה",
+      "rating": 0,
+      "created_at": "2026-07-08T11:03:02.173Z"
+    }
+  ],
+  "applications": [],
+  "profile": {
+    "full_name": "",
+    "title": "",
+    "skills": [],
+    "experience_years": 0,
+    "preferences": {}
+  },
+  "nextRecruiterId": 2,
+  "nextApplicationId": 1
+}
